@@ -3,6 +3,7 @@
 - **Student Name:** SuJaL KuMaR
 - **University Roll No:** `202401100400193`
 - **Forked Repository:** https://github.com/SuJaLKuMaR-2511/SSED-ESE-Set-B (`master`)
+- **Pull Request URL:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/48
 - **Docker Hub Registry:**
   - Backend: https://hub.docker.com/r/skumar0077/food-ordering-backend (`skumar0077/food-ordering-backend:1.0.0`, `:latest`)
   - Frontend: https://hub.docker.com/r/skumar0077/food-ordering-frontend (`skumar0077/food-ordering-frontend:1.0.0`, `:latest`)

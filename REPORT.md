@@ -7,6 +7,7 @@
 | **Course / Paper** | SSED (AI316B) — Set B |
 | **Task** | Deployment and Monitoring of an Online Food Ordering System |
 | **Forked GitHub Repository** | https://github.com/SuJaLKuMaR-2511/SSED-ESE-Set-B (`master`) |
+| **Pull Request URL** | https://github.com/atindeRR/SSED-ESE-Set-B/pull/48 |
 | **Docker Hub Backend Image** | `skumar0077/food-ordering-backend:1.0.0` (https://hub.docker.com/r/skumar0077/food-ordering-backend) |
 | **Docker Hub Frontend Image** | `skumar0077/food-ordering-frontend:1.0.0` (https://hub.docker.com/r/skumar0077/food-ordering-frontend) |
 
